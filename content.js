@@ -35,43 +35,10 @@ window.HBK = {
       "bodyHtml": "<p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Ôn Bích Trì đang viết đến đoạn&nbsp;<em>“Tiêu công tử cười tà mị, một tay chống tường, một tay nâng cằm Vụ Thụy cô nương…</em>” thì chợt thấy sau gáy lành lạnh. Cái cảm giác này…..nàng khẽ kéo cái bao bố quanh người lên…từ từ quay đầu lại phía sau, vô thức siết chặt Chinh Kinh Bân trong tay. Ba năm rồi chưa từng cảm nhận…&nbsp;</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Không phải chứ? Nàng lặng lẽ ngẩng đầu nhìn cánh cửa tre đang run lên nhẹ nhàng. Người gõ cửa rất có lễ phép. Lễ phép đến mức khiến người ta run hết cả người. Ôn Bích Trì bình tĩnh đứng lên, nhét mấy tờ giấy đang viết dở vào tay áo. Ba năm rồi, nếu chôn thì cũng cải mả rồi đấy nhé..</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Ôn Bích Trì nín thở, lò dò bước lại gần cái cửa, tiện tay quệt một nắm nhọ nồi lên hai bên má, lại cố ý bôi thêm chút lên sống mũi. Thế này chó nó mới nhận ra…tay nàng còn chưa chạm đến vách tre thì cánh cửa kẽo kẹt mở ra.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Người đứng bên ngoài dựa lưng vào vách, xoay xoay một cái quạt trong tay, một bộ dáng vừa lười vừa chán.Chỉ có ánh mắt lạnh nhạt, sắc bén như muốn nhìn xuyên cả lớp nhọ nồi trên mặt nàng.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Ôn Bích Trì cứng người.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Trong đầu chỉ còn đúng bốn chữ.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\"><strong style=\"font-weight: bold;\">Xong đời thật rồi.</strong></p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\"><strong>*</strong></p><div style=\"color: rgb(56, 56, 56); font-size: 0.95em;\"><div><div><p style=\"text-align: justify;\">Ôn Bích Trì chạy được ba bước thì bị Tiêu Hoài túm cổ.</p><p style=\"text-align: justify;\">“Buông! Tiêu cẩu tặc!” Nàng vừa đá vừa cào.Một cái.Hai cái.Ba cái.</p><p style=\"text-align: justify;\">Trên mu bàn tay Tiêu Hoài lập tức xuất hiện ba vệt đỏ. Nhưng vẫn không buông cái cổ áo tội nghiệp của nàng.</p><p style=\"text-align: justify;\">Ôn Bích Trì hít một hơi thật sâu rồi bắt đầu mở miệng.</p></div></div><div><div><p style=\"text-align: justify;\"><em>Gió thu hiu hắt lá vàng bay&nbsp;</em></p><p style=\"text-align: justify;\"><em>Quan tham cướp gái giữa ban ngày&nbsp;</em></p><p style=\"text-align: justify;\"><em>Gái xinh gái xấu đều vơ cả&nbsp;</em></p><p style=\"text-align: justify;\"><em>Đêm về lại phải ngủ với con trai..</em></p></div></div><p style=\"text-align: justify;\">Đoàn hộ vệ đồng loạt cúi đầu. Mặc Thất, cận vệ chuyên trách của Tiêu Hoài, cũng là nhân vật đêm đêm đều phải ngủ cùng chủ nhân, …..ở trên sà nhà, cúi đầu đếm ngón chân.&nbsp;Vai run bần bật.&nbsp;Không biết là sợ.&nbsp;Hay nhịn cười.</p><p style=\"text-align: justify;\">Tiêu Hoài day day huyệt thái dương. Cây quạt trong tay hắn vung lên, nhanh như chớp điểm vào sau gáy nàng.&nbsp;<span style=\"font-size: 0.95em;\">Ôn Bích Trì trợn tròn mắt.</span></p><div><p style=\"text-align: justify;\">“Tiêu…”</p><p style=\"text-align: justify;\">Chữ cuối cùng còn chưa kịp mắng xong, người đã&nbsp;mềm nhũn. Tiêu Hoài đỡ lấy người, bế nàng lên, thuận tiện ghì một cái hôn lên vầng trán trơn bóng của nàng. Gầy quá..xương hông đâm cả vào hắn rồi</p><p style=\"text-align: justify;\">Mặc Thất bên cạnh dè dặt nhìn hắn, trong bụng nghĩ lát nữa Ôn cô nương mà tỉnh sẽ cắn chết ngài. Tiêu Hoài khẽ liếc mắt..Mặc Thất vội vã chìa một miếng lụa ra…</p></div></div><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Tiêu Hoài bế Ôn Bích Trì, sải chân về phía Huyền Tích. Chiếc xe như một con quái thú màu đen, nghênh ngang chiếm nửa con đường. Mặc Thất nhanh nhẹn mở cửa xe, rồi há mồm nhìn đại nhân nhà mình cứ thế ném Ôn cô nương vào khoang ghế sau. Hình như đầu của Ôn cô nương còn đập đánh cốp một cái vào thành xe.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Tiêu Hoài sải chân ngồi vào trong xe, trầm mặc nhìn Ôn Bích Trì một lúc rồi để đầu nàng gối lên đùi mình. Lại thuần thục lấy cái chăn bằng lông cáo trắng mà Ôn cô nương trước kia rất thích phủ lên người nàng. Mặc Thất đang tủm tỉm cười thì thấy đại nhân nhà hắn rút cái dây lụa ban nãy ra, cũng thuần thục không kém trói hai tay Ôn cô nương lại. Ồ whoa…Mặc Thất nhìn cái dây, rồi lại nhìn hai dấu răng đỏ chót trên bàn tay Đại nhân thì tặc lưỡi một cái..Không trói lại khéo cô nương chém đại nhân ra làm tám khúc mất.</p><p style=\"text-align: justify; color: rgb(56, 56, 56); font-size: 0.95em;\">Chiếc Huyền Tich hơi lùi lại để lấy đà rồi quay một vòng trên bánh xe sau, gầm lên một tiếng rồi lao vút đi. Mặc Thất gạt lẫy Thanh Dạ hết nấc, lõi cơ thuật vặn xoắn vào nhau, bánh xe cào mặt đá lao vọt như mũi tên rời dây — khóa chặt vệt đen phía trước. Theo sau hắn là mười chiếc Vô tịch màu bạc, tạo thành thế như cánh cung hộ tống Tiêu Hoài. Từ Vân Châu quay lại Phù Nguyên mất khoảng 9 thời..thực ra không xa lắm…nhưng đại nhân nhà hắn mấy ngày nay không ngủ chẳng biết có chịu nổi không</p>"
     },
     {
-      "id": "tan-phong",
-      "title": "Giấc mộng tân phòng",
-      "published": true,
-      "status": "Chương 1",
-      "excerpt": "Ánh nến đỏ rực. Hỷ tự dán kín khắp cửa sổ. Tiêu Hoài đứng trước tân phòng rất lâu.",
-      "paragraphs": [
-        "Chủ tử của hắn lúc này… đang mơ…",
-        "Ánh nến đỏ rực. Hỷ tự dán kín khắp cửa sổ. Tiêu Hoài đứng trước tân phòng rất lâu. Ngoài cửa, tiếng cười nói của khách khứa đã xa dần. Đêm nay hắn uống không ít, thế mà cả tâm lẫn thân đều vô cùng thanh tỉnh. Hắn đẩy cửa bước vào.",
-        "Trong phòng rực rỡ ánh nến, chen lẫn với màu đỏ của chăn đệm. Ôn Bích Trì ngồi ngay ngắn bên giường. Khăn hỉ đỏ che khuất dung nhan. Tiêu Hoài cầm chiếc quạt ngọc. Đầu quạt khẽ nâng. Lớp Hỷ Vây từ từ rơi xuống.",
-        "Thời gian như chậm lại. Gương mặt dưới ánh nến dần hiện rõ. Đôi mắt trong veo như sương sớm đọng trên cánh sen. Khóe môi cong cong mang theo ý cười đầy vẻ trêu chọc. Tiêu Hoài nhìn nàng. Khóe môi vốn luôn lạnh nhạt cũng chậm rãi giãn ra.",
-        "Thiếu nữ nhìn hắn không chớp mắt, tinh nghich buông ra một câu  “Người đâu mà đẹp rai vãi”",
-        "Tiêu Hoài khựng lại. Vãi lại là cái gì nữa. Đẹp thì ok.. Hắn vốn rất ghét người khác bình luận về vẻ ngoài của mình. Nhưng Ôn Bích Trì khen hắn thì lại khác. Ôn Bích Trì bỗng nhảy phắt xuống giường, chạy lại phía án thư, vồ lấy cây bút tự chế hí hoáy viết xuống mấy dòng chữ như gà bới.",
-        "“Chàng quân tử như ngọc, sống mũi cao thẳng.. đẹp như…”",
-        "Mực còn chưa kịp chấm. Một bàn tay đã đưa tới. Rất tự nhiên. Rất dứt khoát. Lấy cây bút khỏi tay nàng.",
-        "Ôn Bích Trì chớp mắt. “Ngài…”",
-        "Tiêu Hoài tiện tay đặt cây bút sang một bên. “Viết sau.” Giọng hắn vẫn bình thản như cũ. Ôn Bích Trì lập tức không phục. “Nhưng cảm hứng—” Chưa nói hết, thì đã bị Tiêu Hoài bế ngang lên.",
-        "“T-Tiêu Hoài!” “Ngài bỏ tôi xuống!”",
-        "Tiêu Hoài cúi mắt nhìn nàng. Khóe môi khẽ nhếch.",
-        "“Không.” Ôn Bích Trì nghẹn họng, tức đến đỏ mặt. Trong đầu lập tức nổi lên một bài thơ.",
-        "Trời sinh quân tử mặt như ngọc,",
-        "Cớ chi tính nết tựa cường hào.",
-        "Họ Tiêu tên Hoài phường dâm tặc",
-        "Đẹp mã mà tâm thối biết bao...",
-        "Không đúng. Câu cuối chưa chỉnh. Hay đổi thành… Nàng cau mày suy nghĩ. Tiêu Hoài ôm nàng, từng bước đi về phía giường cưới. Ánh nến hắt lên vai áo đỏ. Bóng hai người chồng lên nhau.",
-        "Ôn Bích Trì vẫn còn mải sửa câu thơ. Nàng ngẩng đầu. Định hỏi hắn. Tiêu Hoài cũng vừa cúi xuống.",
-        "Trong lòng…",
-        "Trống không. Cánh tay vẫn giữ nguyên tư thế ôm người. Nhưng người trong lòng đã biến mất.",
-        "Nụ cười nơi khóe môi hắn chậm rãi đông cứng.",
-        "“Ôn…”"
-      ],
-      "bodyHtml": "<p style=\"text-align: justify;\">Chủ tử của hắn lúc này… đang mơ…</p><p style=\"text-align: justify;\">Ánh nến đỏ rực. Hỷ tự dán kín khắp cửa sổ. Tiêu Hoài đứng trước tân phòng rất lâu. Ngoài cửa, tiếng cười nói của khách khứa đã xa dần. Đêm nay hắn uống không ít, thế mà cả tâm lẫn thân đều vô cùng thanh tỉnh. Hắn đẩy cửa bước vào.</p><p style=\"text-align: justify;\">Trong phòng rực rỡ ánh nến, chen lẫn với màu đỏ của chăn đệm. Ôn Bích Trì ngồi ngay ngắn bên giường. Khăn hỉ đỏ che khuất dung nhan. Tiêu Hoài cầm chiếc quạt ngọc. Đầu quạt khẽ nâng. Lớp Hỷ Vây từ từ rơi xuống.</p><p style=\"text-align: justify;\">Thời gian như chậm lại. Gương mặt dưới ánh nến dần hiện rõ. Đôi mắt trong veo như sương sớm đọng trên cánh sen. Khóe môi cong cong mang theo ý cười đầy vẻ trêu chọc. Tiêu Hoài nhìn nàng. Khóe môi vốn luôn lạnh nhạt cũng chậm rãi giãn ra.</p><p style=\"text-align: justify;\">Thiếu nữ nhìn hắn không chớp mắt, tinh nghich buông ra một câu&nbsp; “Người đâu mà đẹp rai vãi”</p><p style=\"text-align: justify;\">Tiêu Hoài khựng lại. Vãi lại là cái gì nữa. Đẹp thì ok.. Hắn vốn rất ghét người khác bình luận về vẻ ngoài của mình. Nhưng Ôn Bích Trì khen hắn thì lại khác. Ôn Bích Trì bỗng nhảy phắt xuống giường, chạy lại phía án thư, vồ lấy cây bút tự chế hí hoáy viết xuống mấy dòng chữ như gà bới.</p><p style=\"text-align: justify;\"><em>“Chàng quân tử như ngọc, sống mũi cao thẳng.. đẹp như…”</em></p><p style=\"text-align: justify;\">Mực còn chưa kịp chấm. Một bàn tay đã đưa tới. Rất tự nhiên. Rất dứt khoát. Lấy cây bút khỏi tay nàng.</p><p style=\"text-align: justify;\">Ôn Bích Trì chớp mắt. “Ngài…”</p><p style=\"text-align: justify;\">Tiêu Hoài tiện tay đặt cây bút sang một bên. “Viết sau.” Giọng hắn vẫn bình thản như cũ. Ôn Bích Trì lập tức không phục. “Nhưng cảm hứng—” Chưa nói hết, thì đã bị Tiêu Hoài bế ngang lên.</p><p style=\"text-align: justify;\">“T-Tiêu Hoài!” “Ngài bỏ tôi xuống!”</p><p style=\"text-align: justify;\">Tiêu Hoài cúi mắt nhìn nàng. Khóe môi khẽ nhếch.</p><p style=\"text-align: justify;\">“Không.” Ôn Bích Trì nghẹn họng, tức đến đỏ mặt. Trong đầu lập tức nổi lên một bài thơ.</p><p></p><p style=\"text-align: justify;\"><em>Trời sinh quân tử mặt như ngọc,</em></p><p style=\"text-align: justify;\"><em>Cớ chi tính nết tựa cường hào.</em></p><p style=\"text-align: justify;\"><em>Họ Tiêu tên Hoài phường dâm tặc</em></p><p style=\"text-align: justify;\"><em>Đẹp mã mà tâm thối biết bao...</em></p><p></p><p style=\"text-align: justify;\">Không đúng. Câu cuối chưa chỉnh. Hay đổi thành… Nàng cau mày suy nghĩ. Tiêu Hoài ôm nàng, từng bước đi về phía giường cưới. Ánh nến hắt lên vai áo đỏ. Bóng hai người chồng lên nhau.</p><p style=\"text-align: justify;\">Ôn Bích Trì vẫn còn mải sửa câu thơ. Nàng ngẩng đầu. Định hỏi hắn. Tiêu Hoài cũng vừa cúi xuống.</p><p style=\"text-align: justify;\">Trong lòng…</p><p style=\"text-align: justify;\">Trống không. Cánh tay vẫn giữ nguyên tư thế ôm người. Nhưng người trong lòng đã biến mất.</p><p style=\"text-align: justify;\">Nụ cười nơi khóe môi hắn chậm rãi đông cứng.</p><p style=\"text-align: justify;\">“Ôn…”</p>"
-    },
-    {
       "id": "2c2ba27a-8935-4aa8-8619-7c5781ddf196",
       "title": "Tên khốn kiếp Tiêu Hoài",
       "published": true,
-      "status": "Chương 2",
+      "status": "Chương 1",
       "excerpt": "“Tiêu công tử bất lực, thử ba canh giờ vẫn không tụ được dương khí…”",
       "paragraphs": [
         "Tiêu Hoài mở choàng mắt. Lưng áo đẫm mô hôi. Nhìn xuống Ôn Bích Trì vẫn ngủ say trong lòng, chợt cảm thấy như hắn vừa đi qua luân hồi sinh tử. Mấy lọn tóc của nàng khe khẽ chạm vào tay hắn. Khô ráp hơn nhiều rồi. Ngày trước nàng cứ cách một ngày là lấy nước dừa ủ vào tóc, rồi cuốn một cái khăn thật to lên đầu... Tóc khô rồi vô cùng xuôn mượt, còn thơm ngọt nữa.",
@@ -113,7 +80,7 @@ window.HBK = {
       "id": "5f4a91f0-3dbe-4264-a5ad-cc48ad334eeb",
       "title": "Ngài muốn gì ở ta?",
       "published": true,
-      "status": "Chương 3",
+      "status": "Chương 2",
       "excerpt": "Mặc Thất đi theo Tiêu Hoài mười năm, cũng không thể làm cho chủ tử khói bay nghi ngút trên đỉnh đầu như Ôn tiểu thư mới chăm sóc bệnh nhân có hai Tích. Ôn tiểu thư nấu cháo – vừa mặn vừa cháy khét. Ôn tiểu thư đút thuốc – chủ tử nghẹn hai con ngươi muốn lồi ra. ",
       "paragraphs": [
         "Tiêu Hoài bị thương nên cả đoàn người quyết định dừng chân ở một khách điếm nhỏ. Dù sao công vụ cũng đã hoàn thành, giờ chỉ còn mỗi nhiệm vụ áp giải Ôn Bích Trì về kinh. ",
@@ -142,7 +109,7 @@ window.HBK = {
       "id": "57fead55-b0e0-45da-a327-e3621ceb79ee",
       "title": "Hôn chết Ôn Bích Trì",
       "published": true,
-      "status": "Chương 4",
+      "status": "Chương 3",
       "excerpt": "",
       "paragraphs": [
         "Tiêu Hoài nhìn ánh mắt hốt hoảng của Ôn Bích Trì thì cười nhạt. Bàn tay hắn cũng siết chặt hơn hai cổ tay nàng, hai ngón cái miét nhẹ lên mu bàn tay",
@@ -171,7 +138,7 @@ window.HBK = {
       "id": "4922698a-2caf-4533-aa33-9a006c63dd14",
       "title": "Trở lại Phù Nguyên",
       "published": true,
-      "status": "Chương 5",
+      "status": "Chương 4",
       "excerpt": "Đại từ nhân xưng mới mẻ và ánh mắt khủng bố của Tiêu đại nhân khiến Ôn Bích Trì đơ cả người. Em....em nào...Đức A La, Đức mẹ Maria đâu rồi, tên này lại gọi nàng ta bằng cái xưng hô gì thế này... Hắn lại định thành thân với nàng thật hay sao?",
       "paragraphs": [
         "Ôn Bích Trì bị \"hôn chưa chết\" vẫn khóc um lên một lúc. Tiêu Hoài không dỗ dành nữa, chỉ ôm chặt nàng vào lòng, thỉnh thoảng hôn nhẹ lên trán nàng như để trấn an. ",
@@ -197,7 +164,7 @@ window.HBK = {
       "id": "7abf3644-b6a5-4f72-b10b-2ae03d16270c",
       "title": "Bích Đô và Bát Túc",
       "published": true,
-      "status": "Chương 6",
+      "status": "Chương 5",
       "excerpt": "",
       "paragraphs": [
         "Bích Đô xuất thân vô cùng hiển hách, chính là dòng chó Bạch Khuyển Khai Minh, cực kỳ quý hiếm và thông minh nhất trong các loài chó ở Khang Việt.  Ngày Ôn Bích Trì làm lễ Thệ cánh, trở thành một công dân trưởng thành, Ôn Kính Thư đã đưa con gái đi chọn bạn sinh. Lúc đó nàng muốn chọn một chú mèo Ba tư vô cùng xinh đẹp, mắt xanh biếc cơ. ",
@@ -231,7 +198,7 @@ window.HBK = {
       "id": "f52688ba-38c3-40e5-8006-51496a1619da",
       "title": "Gà rán ngõ Vân Diên.",
       "published": true,
-      "status": "Chương 7",
+      "status": "Chương 6",
       "excerpt": "",
       "paragraphs": [
         "Tiêu Hoài nhìn Ôn Bích Trì quần áo xộc xệch lao từ trong Bát Túc ra, phi thẳng lên giường như một chú mèo tinh nghịch. Hắn cầm lấy Phong Ly trên bàn rồi lại gần nàng",
